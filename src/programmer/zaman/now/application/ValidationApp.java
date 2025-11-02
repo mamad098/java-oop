@@ -28,3 +28,5 @@ public class ValidationApp {
 
   }
 }
+
+// Validate validasi = new Validate()

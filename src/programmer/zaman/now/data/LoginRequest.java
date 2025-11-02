@@ -1,6 +1,6 @@
 package programmer.zaman.now.data;
 
-public record LoginRequest(String username, String password) {
+public record LoginRequest(String username, String password) { // untuk mengisi data aja otomatis
 
   public LoginRequest {
     System.out.println("Membuat object LoginRequest");
